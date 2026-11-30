@@ -69,6 +69,7 @@ Covers products you can sell, audiences you can own, software you can charge for
 - [Awin](https://www.awin.com/) - Global affiliate network that now includes the former ShareASale marketplace.
 - [Rewardful](https://www.rewardful.com/) - Tracks affiliates for businesses that already charge with Stripe.
 - [PartnerStack](https://partnerstack.com/) - Runs partner and affiliate programs for software companies.
+- [Genaya Partner Program](https://www.genaya.com/affiliates) - Pays 15% of what each referred service business pays Genaya for its first 12 months, rising to 20% and then 25% as active referrals grow.
 
 ## Advertising
 
