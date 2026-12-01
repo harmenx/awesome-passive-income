@@ -69,6 +69,7 @@ Covers products you can sell, audiences you can own, software you can charge for
 - [Awin](https://www.awin.com/) - Global affiliate network that now includes the former ShareASale marketplace.
 - [Rewardful](https://www.rewardful.com/) - Tracks affiliates for businesses that already charge with Stripe.
 - [PartnerStack](https://partnerstack.com/) - Runs partner and affiliate programs for software companies.
+- [Marquorum](https://marquorum.com/) - Pays approved creators recurring commissions on eligible customer subscriptions to Agentic Services, starting with Revenue Scout.
 
 ## Advertising
 
