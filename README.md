@@ -160,6 +160,7 @@ Covers products you can sell, audiences you can own, software you can charge for
 - [Treasury bills](https://www.treasurydirect.gov/marketable-securities/treasury-bills/) - Official guide to buying short-term U.S. Treasury bills.
 - [Savings bonds](https://www.treasurydirect.gov/savings-bonds/) - Official guide to Series EE and Series I savings bonds.
 - [BiggerPockets](https://www.biggerpockets.com/) - Community, calculators, and guides for rental property.
+- [Firenomics](https://firenomics.com/) - FIRE blog applying expected-value math to withdrawal rates, savings rates, and early-retirement decisions.
 
 ## On-chain Yield
 
