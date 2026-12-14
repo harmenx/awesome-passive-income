@@ -141,6 +141,7 @@ Covers products you can sell, audiences you can own, software you can charge for
 - [RevenueCat overview](https://www.revenuecat.com/docs/welcome/overview) - Introduction to in-app subscriptions, entitlements, and charts.
 - [Disclosures 101 for Social Media Influencers](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers) - U.S. Federal Trade Commission guide to disclosing paid endorsements.
 - [Do Things that Don't Scale](https://www.paulgraham.com/ds.html) - Essay on recruiting the first customers by hand.
+- [Can a gaming PC make money?](https://www.ministryofgaming.com/blog/make-money-with-gaming-pc) - Compares compute sharing, mining and paid gaming sessions with selling an idle PC over the same six months.
 
 ## Communities
 
