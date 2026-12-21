@@ -267,6 +267,7 @@ Buying a business that already earns skips the slow start, at the cost of capita
 - [AdMob quick start](https://developers.google.com/admob/android/next-gen/quick-start) - Current setup guide for the Google Mobile Ads SDK on Android.
 - [Ghost memberships](https://docs.ghost.org/members/) - Documentation for paid members, tiers, and newsletters in Ghost.
 - [RevenueCat overview](https://www.revenuecat.com/docs/welcome/overview) - Introduction to in-app subscriptions, entitlements, and charts.
+- [Contributor payout comparison](https://income.agentlife.app/guides/ai-agent-passive-income/owner-required/) - Compares when repeat sales on Adobe Stock, Shutterstock and Gumroad trigger a transfer and when the seller must request one.
 
 ## Tax and Disclosure
 
