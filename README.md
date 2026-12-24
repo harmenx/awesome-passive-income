@@ -55,6 +55,7 @@ Suits people who can package knowledge or a skill into a download. The product t
 - [Draft2Digital](https://draft2digital.com/) - Distributes a self-published book to many ebook and print stores from one upload.
 - [IngramSpark](https://www.ingramspark.com/) - Prints self-published books on demand and distributes them to bookstores and libraries.
 - [ACX](https://www.acx.com/) - Pays royalties on audiobooks sold through Audible.
+- [Plandalf](https://plandalf.com/) - Adds a checkout to a website you already have, with order bumps and upsells, paid into your own Stripe account.
 
 ## Templates and Assets
 
