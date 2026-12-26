@@ -137,6 +137,7 @@ Suits content sites, newsletters, and channels that already help readers choose 
 - [Geniuslink](https://geniuslink.com/) - Sends each visitor to their local Amazon or app store so international clicks still earn.
 - [Rewardful](https://www.rewardful.com/) - Tracks affiliates for businesses that already charge with Stripe.
 - [FirstPromoter](https://firstpromoter.com/) - Runs affiliate and referral programs for subscription software.
+- [Sidechair Partner Program](https://sidechair.trading/partners) - Pays 30% recurring commission on subscriptions to a trading education platform, monthly by PayPal or Wise with no minimum.
 
 ## Advertising and Sponsorships
 
